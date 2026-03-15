@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>易家乐的前端笔记</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Font Awesome 图标库 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- 头部区域 -->
+    <header class="header">
+      <div class="header-container">
+        <h1 class="blog-title">易家乐的前端笔记</h1>
+        <nav class="nav-menu">
+          <ul>
+            <li><a href="#" class="nav-link active">首页</a></li>
+            <li><a href="#" class="nav-link">关于</a></li>
+            <li><a href="#" class="nav-link">联系</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="main-content">
+      <!-- 文章卡片容器 -->
+      <div class="articles-container">
+        <!-- 文章卡片 1 -->
+        <article class="article-card">
+          <div class="card-image">
+            <img src="https://picsum.photos/300/200?random=1" alt="文章配图" />
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">JavaScript 异步编程详解</h2>
+            <p class="card-excerpt">
+              深入理解 Promise、async/await 和事件循环机制，掌握现代 JavaScript
+              异步编程的核心概念...
+            </p>
+            <div class="card-meta">
+              <span class="card-date">
+                <i class="fas fa-calendar"></i> 2026-01-15
+              </span>
+            </div>
+            <button class="read-more-btn" data-title="JavaScript 异步编程详解">
+              阅读更多
+            </button>
+          </div>
+        </article>
+
+        <!-- 文章卡片 2 -->
+        <article class="article-card">
+          <div class="card-image">
+            <img src="https://picsum.photos/300/200?random=2" alt="文章配图" />
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">CSS Grid 布局实战指南</h2>
+            <p class="card-excerpt">
+              从基础到进阶，全面掌握 CSS Grid 布局系统，打造响应式网页设计...
+            </p>
+            <div class="card-meta">
+              <span class="card-date">
+                <i class="fas fa-calendar"></i> 2026-01-12
+              </span>
+            </div>
+            <button class="read-more-btn" data-title="CSS Grid 布局实战指南">
+              阅读更多
+            </button>
+          </div>
+        </article>
+
+        <!-- 文章卡片 3 -->
+        <article class="article-card">
+          <div class="card-image">
+            <img src="https://picsum.photos/300/200?random=3" alt="文章配图" />
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">React Hooks 最佳实践</h2>
+            <p class="card-excerpt">
+              探索 React Hooks 的使用技巧，提升组件开发效率和代码质量...
+            </p>
+            <div class="card-meta">
+              <span class="card-date">
+                <i class="fas fa-calendar"></i> 2026-01-10
+              </span>
+            </div>
+            <button class="read-more-btn" data-title="React Hooks 最佳实践">
+              阅读更多
+            </button>
+          </div>
+        </article>
+
+        <!-- 文章卡片 4 -->
+        <article class="article-card">
+          <div class="card-image">
+            <img src="https://picsum.photos/300/200?random=4" alt="文章配图" />
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">TypeScript 类型系统深入理解</h2>
+            <p class="card-excerpt">
+              学习 TypeScript 的高级类型特性，编写更安全、更可维护的代码...
+            </p>
+            <div class="card-meta">
+              <span class="card-date">
+                <i class="fas fa-calendar"></i> 2026-01-08
+              </span>
+            </div>
+            <button
+              class="read-more-btn"
+              data-title="TypeScript 类型系统深入理解"
+            >
+              阅读更多
+            </button>
+          </div>
+        </article>
+
+        <!-- 文章卡片 5 -->
+        <article class="article-card">
+          <div class="card-image">
+            <img src="https://picsum.photos/300/200?random=5" alt="文章配图" />
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">前端性能优化技巧</h2>
+            <p class="card-excerpt">
+              从加载速度到运行时性能，全面介绍前端性能优化的实用方法...
+            </p>
+            <div class="card-meta">
+              <span class="card-date">
+                <i class="fas fa-calendar"></i> 2026-01-05
+              </span>
+            </div>
+            <button class="read-more-btn" data-title="前端性能优化技巧">
+              阅读更多
+            </button>
+          </div>
+        </article>
+
+        <!-- 文章卡片 6 -->
+        <article class="article-card">
+          <div class="card-image">
+            <img src="https://picsum.photos/300/200?random=6" alt="文章配图" />
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Vue 3 Composition API 入门</h2>
+            <p class="card-excerpt">
+              了解 Vue 3 的 Composition API,体验更灵活的组件组织方式...
+            </p>
+            <div class="card-meta">
+              <span class="card-date">
+                <i class="fas fa-calendar"></i> 2026-01-03
+              </span>
+            </div>
+            <button
+              class="read-more-btn"
+              data-title="Vue 3 Composition API 入门"
+            >
+              阅读更多
+            </button>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- 侧边栏 -->
+    <aside class="sidebar">
+      <!-- 个人简介 -->
+      <section class="sidebar-section">
+        <div class="profile">
+          <div class="profile-avatar">
+            <img src="https://picsum.photos/100/100?random=avatar" alt="头像" />
+          </div>
+          <h3 class="profile-name">易家乐</h3>
+          <p class="profile-bio">
+            一名从土木工程转向前端开发的程序员，热爱学习新技术，分享前端开发经验和心得。
+            专注于 JavaScript、React、Vue 等现代前端技术栈。
+          </p>
+        </div>
+      </section>
+
+      <!-- 分类列表 -->
+      <section class="sidebar-section">
+        <h3 class="sidebar-title">文章分类</h3>
+        <ul class="category-list">
+          <li>
+            <a href="#" class="category-link" data-category="JavaScript"
+              >JavaScript</a
+            >
+          </li>
+          <li><a href="#" class="category-link" data-category="CSS">CSS</a></li>
+          <li>
+            <a href="#" class="category-link" data-category="React">React</a>
+          </li>
+          <li><a href="#" class="category-link" data-category="Vue">Vue</a></li>
+          <li>
+            <a href="#" class="category-link" data-category="TypeScript"
+              >TypeScript</a
+            >
+          </li>
+          <li>
+            <a href="#" class="category-link" data-category="性能优化"
+              >性能优化</a
+            >
+          </li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- 底部区域 -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="copyright">© 2026 易家乐</p>
+        <div class="social-icons">
+          <a href="#" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" class="social-link" aria-label="微博">
+            <i class="fab fa-weibo"></i>
+          </a>
+          <a href="#" class="social-link" aria-label="邮箱">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
